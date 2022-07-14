@@ -1,4 +1,4 @@
-Django
+## Django How to
 
 ## Quick install guide
 
