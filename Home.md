@@ -1,0 +1,68 @@
+Django
+
+## Quick install guide
+
+### Install python 3.8,3.9 or 3.10
+```
+sudo apt upgrade
+sudo apt update
+sudo apt install -y xz-utils
+sudo apt install -y build-essential
+sudo apt install -y libssl-dev
+sudo apt install -y libsqlite3-dev
+sudo apt install -y zlib1g-dev
+sudo apt install -y libffi-dev
+mkdir ~/python_src
+wget https://www.python.org/ftp/python/3.9.9/Python-3.9.9.tar.xz
+tar xf Python-3.9.9.tar.xz 
+cd Python-3.9.9
+./configure --enable-shared --prefix=/home/wsgi/Python-3.9.9 --with-ensurepip=install --enable-optimizations
+make
+make install
+
+vim ~/.bashrc
+export PATH=/home/wsgi/Python-3.9.9/bin:$PATH
+export LD_LIBRARY_PATH=/home/wsgi/Python-3.9.9/lib
+export LD_RUN_PATH=/home/wsgi/Python-3.9.9/lib
+```
+
+### Install Apache and mod_wsgi for Production
+To be ...}
+
+### Install databindings
+`If you’re using PostgreSQL, you’ll need the psycopg2 package. Refer to the PostgreSQL notes for further details.`
+`If you’re using MySQL or MariaDB, you’ll need a DB API driver like mysqlclient. See notes for the MySQL backend for details.`
+`If you’re using SQLite you might want to read the SQLite backend notes.`
+`If you’re using Oracle, you’ll need a copy of cx_Oracle, but please read the notes for the Oracle backend for details regarding supported versions of both Oracle and cx_Oracle.`
+`If you’re using an unofficial 3rd party backend, please consult the documentation provided for any additional requirements.`
+
+
+### Install Docker 
+[[here](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04-es)]
+
+
+### Clone the repository to your local machine.
+git clone https://github.com/jordy33/django-markdown-editor.git
+
+### Create a Python virtual environment:
+```
+cd django-markdown-editor/
+python3 -m venv venv
+echo venv/ >> .gitignore
+echo martor >> requirements.txt
+echo gunicorn >> requirements.txt
+pip install -r requirements.txt
+```
+
+
+- And start the development server, you can visit your application at http://127.0.0.1:8000:
+```
+cd martor_demo
+python manage.py runserver 0.0.0.0:8000
+```
+Note:
+```
+You have 18 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+```
+
