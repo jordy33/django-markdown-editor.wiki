@@ -1,6 +1,6 @@
 ## Django How to
 
-## Quick install guide
+Quick install guide
 
 ### Install python 3.8,3.9 or 3.10
 ```
