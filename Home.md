@@ -66,3 +66,22 @@ You have 18 unapplied migration(s). Your project may not work properly until you
 Run 'python manage.py migrate' to apply them.
 ```
 
+Django uses the standard [Unittest](https://docs.python.org/3/library/unittest.html) library, 
+so we can get on writing tests right away.
+
+Create a file called app/testPosts.py:
+```
+cd django-markdown-editor/martor_demo
+python3 manage.py test
+```
+
+Another tests that Django supplies are the [deployment checklists](https://docs.djangoproject.com/en/3.0/howto/deployment/checklist/). These are scripts that check for potentially dangerous security settings.
+
+```
+python manage.py check --deploy
+```
+
+### Continuous Integration
+
+
+
