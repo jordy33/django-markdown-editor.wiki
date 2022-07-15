@@ -166,7 +166,10 @@ RUN /home/django-markdown-editor/venv/bin/pip install -r /home/django-markdown-e
 EXPOSE 80
 CMD /home/django-markdown-editor/venv/bin/python3.9 /home/django-markdown-editor/martor_demo/manage.py  runserver 0.0.0.0:80
 ```
-
+Buid image:
+```
+docker build -t webserver .
+```
 Run the image created by the docker file:
 ```
 docker run -itd -p 80:80 <image>
@@ -176,3 +179,14 @@ List the cointainers:
 ```
 docker container ls
 ```
+
+AWS ECR Elastic Container Service: Repository for storing the containers (Like Docker Hub)
+Click on ECR (elastic container registry
+And click get start to create a repository
+
+
+Instalal in machine
+sudo apt install awscli
+
+aws ecr-public get-login-password --region us-east-1 | docker login --username AWS --password-stdin public.ecr.aws/v3b5k4d4
+
