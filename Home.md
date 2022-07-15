@@ -83,5 +83,56 @@ python manage.py check --deploy
 
 ### Continuous Integration
 
+Deploy using docker
+
+Docker Commands:
+
+Virtual Machine Info:
+```
+docker info
+```
+
+Docker pull: used to pull from docker hub
+```
+docker pull ubuntu:20.04
+```
+ 
+Docker push: To push an image to Docker Hub, you must first name your local image using your Docker Hub username and the repository name that you created through Docker Hub on the web.
+
+Docker image: 
+An image is comparable to a snapshot in virtual machine (VM) environments
+```
+docker image ls -a
+```
+
+Docker run an image
+```
+docker run -it -p 80:80 <image ID>
+```
+
+The 'docker ps' is a Docker command to list the running containers by default
+```
+docker ps -a
+```
+
+Stop a container:
+```
+docker stop <container id>
+```
+
+Kill a container:
+```
+docker kill <container id>
+```
+
+Remove a container:
+```
+docker rm <container id>
+```
+
+Docker commit
+```
+docker commit <container id> python39
+```
 
 
