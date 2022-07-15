@@ -169,7 +169,7 @@ CMD /home/django-markdown-editor/venv/bin/python3.9 /home/django-markdown-editor
 
 Run the image created by the docker file:
 ```
-docker run -itd -p 8000:8000 <image>
+docker run -itd -p 80:80 <image>
 ```
 
 List the cointainers:
