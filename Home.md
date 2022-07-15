@@ -163,7 +163,16 @@ RUN echo gunicorn >> /home/django-markdown-editor/requirements.txt
 RUN python3.9 -m venv /home/django-markdown-editor/venv
 RUN ls /home/django-markdown-editor/*
 RUN /home/django-markdown-editor/venv/bin/pip install -r /home/django-markdown-editor/requirements.txt
-EXPOSE 8000
-CMD /home/django-markdown-editor/venv/bin/python3.9 /home/django-markdown-editor/martor_demo/manage.py  runserver 0.0.0.0:8000
+EXPOSE 80
+CMD /home/django-markdown-editor/venv/bin/python3.9 /home/django-markdown-editor/martor_demo/manage.py  runserver 0.0.0.0:80
 ```
 
+Run the image created by the docker file:
+```
+docker run -itd -p 8000:8000 <image>
+```
+
+List the cointainers:
+```
+docker container ls
+```
